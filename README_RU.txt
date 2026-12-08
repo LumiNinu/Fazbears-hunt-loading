@@ -11,9 +11,9 @@ FAZBEAR'S HUNT — экран подключения v1.0
    Для демонстрации интерфейса с тестовыми данными добавьте ?preview=1.
    Не добавляйте ?preview=1 в адрес для игрового сервера.
 3. В garrysmod/cfg/server.cfg добавьте:
-   sv_loadingurl "https://ВАШ-ДОМЕН/fh_loading/index.html"
+   sv_loadingurl "https://lumininu.github.io/Fazbears-hunt-loading/"
    Если сервер не применяет настройку при запуске, используйте autoexec.cfg
-   или параметр запуска +sv_loadingurl "https://ВАШ-ДОМЕН/fh_loading/index.html".
+   или параметр запуска +sv_loadingurl "https://lumininu.github.io/Fazbears-hunt-loading/".
 4. Переподключитесь к серверу. Не используйте asset://: у новых клиентов
    файлов сайта ещё нет.
 
